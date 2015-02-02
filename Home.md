@@ -3,6 +3,7 @@ Google Calendar for Chrome
 
 [Install now](https://chrome.google.com/webstore/detail/google-calendar-by-google/gmbgaklkmjakoegficnlkhebmhkjfich).
 
+![image](https://cloud.githubusercontent.com/assets/343845/6007592/39061a0e-aad0-11e4-9b89-10154d4474d1.png)
 
 Easily check Google Calendar and add new events from websites you visit.
 ------------------------------------------------------------------------
