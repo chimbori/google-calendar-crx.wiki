@@ -1,6 +1,6 @@
 ## Why is authorization required?
 
-Google Calendar for Chrome 1.5+ uses the industry-standard OAuth protocol to fetch your calendar. Once authorized, it remembers that you granted permission, and will not request it every time you start Chrome. Google turned off [version 2 of the Google Calendar Data API](https://developers.google.com/google-apps/calendar/v2/developers_guide_protocol) in November 2014. All apps at this point need to use OAuth-based authentication.
+Google Calendar for Chrome 1.5+ uses the industry-standard OAuth protocol to fetch your calendar. Once authorized, it remembers that you granted permission, and will not request it every time you start Chrome. Google turned off [version 2 of the Google Calendar Data API](https://developers.google.com/google-apps/calendar/v2/developers_guide_protocol) in November 2014, which had earlier made it possible to re-use your browser credentials. This is no longer permitted, and all apps at this point need to use OAuth-based authentication.
 
 ## I have multiple Google accounts, how can I see events from calendars in both accounts?
 
