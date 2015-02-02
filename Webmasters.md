@@ -1,4 +1,4 @@
-The extension detects events on any site that uses the hCalendar microformat or derivative microformats like hResume.
+The extension detects events on any site that uses the [hCalendar microformat](http://microformats.org/wiki/hcalendar) or derivative microformats like [hResume](http://microformats.org/wiki/hresume).
 
 If you’d like events on your page to be automatically accessible, make sure you are using these microformats for your event data.
 
