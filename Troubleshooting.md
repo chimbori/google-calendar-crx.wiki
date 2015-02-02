@@ -24,4 +24,4 @@ If you are having trouble authorizing, please follow the steps below:
 
 1. If that fails too, **uninstall this extension, and reinstall** it from the Chrome Web Store.
 
-1. If nothing seems to work, [please **report an issue** with detailed logs](https://github.com/manastungare/google-calendar-crx/wiki/Submitting-a-bug-report).
+1. If nothing seems to work, follow the instructions under [[Reporting an issue]].
