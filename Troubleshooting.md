@@ -8,6 +8,6 @@ If you are having trouble authorizing, please follow the steps below:
 
 1. If that does not fix the authorization issue, then **Sign Out of Chrome**, and sign back in. [Detailed instructions are available on the Chrome Support site](https://support.google.com/chrome/answer/2390059). Several users have reported that this fixes the issue (which means this is a Chrome issue, not specific to this extension.)
 
-1. If that fails too, **uninstall this extension, and reinstall** it from the Chrome Web Store.
+1. If that fails too, **Uninstall and Reinstall** from the Chrome Web Store.
 
 1. If nothing seems to work, follow the instructions under [[Reporting an issue]].
