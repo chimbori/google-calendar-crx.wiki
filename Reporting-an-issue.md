@@ -1,3 +1,5 @@
+Before reporting an issue, please follow all steps on the [[Troubleshooting]] page.
+
 If you encounter an issue with Google Calendar for Chrome, please report an issue with as much detailed information as possible. If you do not include logs or a screenshot, I may not be able to help diagnose the problem.
 
 1. Click on the Calendar icon next to the URL omnibox. This will open the popup showing your agenda. 
