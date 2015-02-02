@@ -1,8 +1,8 @@
 # Troubleshooting
 
-If you are having trouble authorizing, please follow the steps below:
+If you are having trouble authorizing, please follow the steps below. These steps have been tried and tested by several users, and by the last step, almost all problems have been resolved.
 
-1. **Minimize all Chrome windows** and see if there is an authorization dialog lurking below all the windows. [crbug.com/428856](http://crbug.com/428856) If there is, simply authorize it and you should be able to continue.
+1. **Minimize all Chrome windows** and see if there is an authorization dialog lurking below all the windows. This is a [Chrome issue](http://crbug.com/428856) where a dialog can lie underneath everything else and thus very easy to miss. Simply authorize it and you should be able to continue.
 
 1. If there was no dialog in the step above, or if authorizing it did not change anything, **Restart Chrome**.
 
