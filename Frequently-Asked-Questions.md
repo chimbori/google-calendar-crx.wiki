@@ -13,3 +13,7 @@ There are two ways: let’s assume your accounts are called `Personal` and `Work
 - Create a separate Chrome profile for each account, `Personal` and `Work`. You can then keep your `Personal` calendars separate from `Work`, but still access them in two different windows.
 
     [Instructions on how to create a separate Chrome profile are available here](https://support.google.com/chrome/answer/142059).
+
+## I’m stuck on the `Authorizing…` dialog for a long time.
+
+Follow the steps in this [[Troubleshooting]] guide.
