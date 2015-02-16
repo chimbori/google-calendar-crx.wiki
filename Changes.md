@@ -1,5 +1,11 @@
 # What’s New!
 
+## 2.1
+
+- Dutch translations, thanks to Peter Fortuin & Sander Bol.
+- New option to include or exclude all-day events when showing the “time to next event” on the icon badge.
+- Quick Add UI is now even quicker. The dropdown closes as soon as you save an event, so you can continue to add more events one after the other quickly. (earlier, it waited to close until after the event was correctly saved.)
+
 ## 2.0
 
 - Material Design throughout!
