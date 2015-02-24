@@ -1,5 +1,9 @@
 # What’s New!
 
+## Upcoming
+- French translations, thanks to Sebastien (https://github.com/bonaime).
+- Czech translations, thanks to DJohnny (https://github.com/hermajan).
+
 ## 2.1
 
 - Dutch translations, thanks to Peter Fortuin & Sander Bol.
