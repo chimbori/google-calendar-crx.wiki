@@ -4,6 +4,14 @@
 - French translation, thanks to Sebastien (https://github.com/bonaime).
 - Czech translation, thanks to DJohnny (https://github.com/hermajan).
 - Burmese translation, thanks to La Min Ko (https://github.com/lminko).
+- Norwegian translation, thanks to Geir Olav (https://github.com/geirolav).
+- Romanian translation, thanks to Daniel Ferecatu (https://github.com/danielferecatu).
+- Portuguese (Brazilian) translation, thanks to Bruno Mioto (https://github.com/BrunoMioto).
+- Ukrainian translation, thanks to ardeus-ua (https://github.com/ardeus-ua).
+- Russian translation, thanks to ardeus-ua (https://github.com/ardeus-ua).
+- Italian translation, thanks to Roberto Figura.
+- German translation, thanks to Steindi01 (https://github.com/Steindi01)
+
 
 ## 2.1
 
