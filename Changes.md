@@ -7,20 +7,19 @@
 - Norwegian translation, thanks to Geir Olav (https://github.com/geirolav).
 - Romanian translation, thanks to Daniel Ferecatu (https://github.com/danielferecatu).
 - Portuguese (Brazilian) translation, thanks to Bruno Mioto (https://github.com/BrunoMioto).
+
+## 2.2
 - Ukrainian translation, thanks to ardeus-ua (https://github.com/ardeus-ua).
 - Russian translation, thanks to ardeus-ua (https://github.com/ardeus-ua).
 - Italian translation, thanks to Roberto Figura.
 - German translation, thanks to Steindi01 (https://github.com/Steindi01)
 
-
 ## 2.1
-
 - Dutch translations, thanks to Peter Fortuin & Sander Bol.
 - New option to include or exclude all-day events when showing the “time to next event” on the icon badge.
 - Quick Add UI is now even quicker. The dropdown closes as soon as you save an event, so you can continue to add more events one after the other quickly. (earlier, it waited to close until after the event was correctly saved.)
 
 ## 2.0
-
 - Material Design throughout!
 - Quick Add can create events without going to the main calendar.
 - Quick Add lets you pick which calendar to add events to.
