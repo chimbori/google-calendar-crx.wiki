@@ -1,6 +1,6 @@
 # What’s New!
 
-## Upcoming
+## 2.3
 - French translation, thanks to Sebastien (https://github.com/bonaime).
 - Czech translation, thanks to DJohnny (https://github.com/hermajan).
 - Burmese translation, thanks to La Min Ko (https://github.com/lminko).
