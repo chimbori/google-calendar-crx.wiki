@@ -1,5 +1,12 @@
 # What’s New!
 
+## 2.4
+- URLs refer to calendar.google.com instead of www.google.com
+- Chinese translation, thanks to Kelvin Lee (https://github.com/lee011)
+- Fixes to Spanish translation, thanks to Derek Price (https://github.com/donlelek)
+- Hungarian translation, thanks to Laszlo Gardonyi
+- Turkish translation, thanks to Can Yıldız (https://github.com/canyildiz)
+
 ## 2.3
 - French translation, thanks to Sebastien (https://github.com/bonaime).
 - Czech translation, thanks to DJohnny (https://github.com/hermajan).
