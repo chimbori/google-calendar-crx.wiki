@@ -1,5 +1,11 @@
 # What’s New!
 
+## 2.5
+- Polish translation, thanks to Chaos Engine (https://github.com/ChaosEngine)
+- Chinese translation fixes, thanks to Cooper Luan (https://github.com/CooperLuan)
+- Vietnamese translation, thanks to Thanh Duy Phan (https://github.com/thanhpd)
+- Reduced Analytics logging.
+
 ## 2.4
 - URLs refer to calendar.google.com instead of www.google.com
 - Chinese translation, thanks to Kelvin Lee (https://github.com/lee011)
