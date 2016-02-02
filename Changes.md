@@ -1,31 +1,37 @@
 # What’s New!
 
+## 2.6
+- Serbian translation, thanks to [Nikola Stojiljkovic Constup](https://github.com/nikola-stojiljkovic-constup)
+- Bug fix: Update badge when no future events found. Thanks to [Will Rowe](https://github.com/willrowe)
+- Korean translation, thanks to [Bizu Kim](https://github.com/sysilion)
+- Arabic translation, thanks to [Yohanna](https://github.com/Yohanna)
+
 ## 2.5
-- Polish translation, thanks to Chaos Engine (https://github.com/ChaosEngine)
-- Chinese translation fixes, thanks to Cooper Luan (https://github.com/CooperLuan)
-- Vietnamese translation, thanks to Thanh Duy Phan (https://github.com/thanhpd)
+- Polish translation, thanks to [Chaos Engine](https://github.com/ChaosEngine)
+- Chinese translation fixes, thanks to [Cooper Luan](https://github.com/CooperLuan)
+- Vietnamese translation, thanks to [Thanh Duy Phan](https://github.com/thanhpd)
 - Reduced Analytics logging.
 
 ## 2.4
 - URLs refer to calendar.google.com instead of www.google.com
-- Chinese translation, thanks to Kelvin Lee (https://github.com/lee011)
-- Fixes to Spanish translation, thanks to Derek Price (https://github.com/donlelek)
+- Chinese translation, thanks to [Kelvin Lee](https://github.com/lee011)
+- Fixes to Spanish translation, thanks to [Derek Price](https://github.com/donlelek)
 - Hungarian translation, thanks to Laszlo Gardonyi
-- Turkish translation, thanks to Can Yıldız (https://github.com/canyildiz)
+- Turkish translation, thanks to [Can Yıldız](https://github.com/canyildiz)
 
 ## 2.3
-- French translation, thanks to Sebastien (https://github.com/bonaime).
-- Czech translation, thanks to DJohnny (https://github.com/hermajan).
-- Burmese translation, thanks to La Min Ko (https://github.com/lminko).
-- Norwegian translation, thanks to Geir Olav (https://github.com/geirolav).
-- Romanian translation, thanks to Daniel Ferecatu (https://github.com/danielferecatu).
-- Portuguese (Brazilian) translation, thanks to Bruno Mioto (https://github.com/BrunoMioto).
+- French translation, thanks to [Sebastien](https://github.com/bonaime).
+- Czech translation, thanks to [DJohnny](https://github.com/hermajan).
+- Burmese translation, thanks to [La Min Ko](https://github.com/lminko).
+- Norwegian translation, thanks to [Geir Olav](https://github.com/geirolav).
+- Romanian translation, thanks to [Daniel Ferecatu](https://github.com/danielferecatu).
+- Portuguese (Brazilian) translation, thanks to [Bruno Mioto](https://github.com/BrunoMioto).
 
 ## 2.2
-- Ukrainian translation, thanks to ardeus-ua (https://github.com/ardeus-ua).
-- Russian translation, thanks to ardeus-ua (https://github.com/ardeus-ua).
+- Ukrainian translation, thanks to [ardeus-ua](https://github.com/ardeus-ua).
+- Russian translation, thanks to [ardeus-ua](https://github.com/ardeus-ua).
 - Italian translation, thanks to Roberto Figura.
-- German translation, thanks to Steindi01 (https://github.com/Steindi01)
+- German translation, thanks to [Steindi01](https://github.com/Steindi01)
 
 ## 2.1
 - Dutch translations, thanks to Peter Fortuin & Sander Bol.
