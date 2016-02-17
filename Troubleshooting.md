@@ -1,3 +1,5 @@
+## Connection / Authorization Issues
+
 If you are having trouble authorizing, please follow the steps below. These steps have been tried and tested by several users, and by the last step, almost all problems have been resolved.
 
 ![image](https://cloud.githubusercontent.com/assets/343845/6008240/e0d1ef34-aad4-11e4-984d-0b9de7e3c286.png)
@@ -11,3 +13,8 @@ If you are having trouble authorizing, please follow the steps below. These step
 1. If that fails too, **Uninstall and Reinstall** from the Chrome Web Store.
 
 1. If nothing seems to work, follow the instructions under [[Reporting an issue]].
+
+## Bugs with the Quick Add feature
+
+There are several issues with the Quick Add feature that are basically bugs in Google Calendar. It is not possible to fix them directly within this Chrome extension. [Please send feedback to Google directly, using the instructions](https://github.com/manastungare/google-calendar-crx/wiki/Bugs-with-Quick-Add-feature).
+
