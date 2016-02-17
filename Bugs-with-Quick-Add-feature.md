@@ -6,7 +6,11 @@ I have informed the Google Calendar team about this bug several times and provid
 
 ![image](https://cloud.githubusercontent.com/assets/313942/13119459/451cefac-d577-11e5-90cf-644b0d38dab1.png)
 
+
+
 To all monitoring this, I recommend reporting this issue from Calendar “Send Feedback” option. 
+
 ![image](https://cloud.githubusercontent.com/assets/313942/13119420/1407f6fa-d577-11e5-9e0f-2f1d10520fb9.png)
+
 
 Thanks to @fedorov for this detailed write-up! Hopefully, if many users send feedback, the team will take it seriously.
