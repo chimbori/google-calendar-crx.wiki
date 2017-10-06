@@ -1,5 +1,13 @@
 # What’s New!
 
+## 2.8
+- Added document icon for quickly accessing event attachments, thanks to [Ori Livneh](https://github.com/atdt)
+- Quick Added events shown in a popup, thanks to [Jeremy Fourna](https://github.com/jeremyfourna)
+- Quick Add events with Ctrl+Enter (or Cmd+Enter), thanks to [Jeremy Fourna](https://github.com/jeremyfourna)
+- German translation, thanks to [strollingHeifer](https://github.com/strollingHeifer)
+- Bulgarian translation, thanks to [smoke](https://github.com/smoke)
+- Hebrew translation, thanks to [nirgn975](https://github.com/nirgn975)
+
 ## 2.6
 - Serbian translation, thanks to [Nikola Stojiljkovic Constup](https://github.com/nikola-stojiljkovic-constup)
 - Bug fix: Update badge when no future events found. Thanks to [Will Rowe](https://github.com/willrowe)
