@@ -5,6 +5,6 @@
 
 # What about …?
 
-- [[Changelog||Changelog]]
-- [[Reminders, Tasks, etc.||Reminders,-Tasks,-etc.]]
-- [[Supported Browsers||Supported-Browsers]]
+- [[Changelog|Changelog]]
+- [[Reminders, Tasks, etc.|Reminders,-Tasks,-etc.]]
+- [[Supported Browsers|Supported-Browsers]]
