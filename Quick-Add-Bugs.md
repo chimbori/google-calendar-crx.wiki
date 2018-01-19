@@ -1,3 +1,5 @@
+**tl;dr: Quick Add is buggy, I cannot do anything about it, please complain directly to Google.**
+
 The Quick Add feature where you can type “Dinner with Michael 7pm tomorrow” and have it create the event automatically is based on the Quick Add feature provided by Google.
 
 It has several known issues, and will create events on the wrong date. E.g. if you type “Dinner with Michael on Tuesday” and today is Wednesday, then it will create that event for yesterday instead of next Tuesday.
