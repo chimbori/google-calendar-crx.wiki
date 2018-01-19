@@ -1,7 +1,7 @@
 # Troubleshooting
 
-- Problems signing in? [[Accounts and Authorization|Accounts-and-Authorization]]
-- Bugs with Quick Add? [[It is known|Quick-Add-Bugs]]
+- Problems signing in? See [[Accounts and Authorization|Accounts-and-Authorization]].
+- Bugs with Quick Add? See [[known issues with Quick Add|Quick-Add-Bugs]].
 
 # What about …?
 
