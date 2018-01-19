@@ -1,6 +1,6 @@
 # Signing In
 
-## Stuck at `Authorizing…`
+## Stuck at “Authorizing…”
 
 Follow the steps below.
 
