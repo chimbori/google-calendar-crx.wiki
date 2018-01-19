@@ -20,6 +20,6 @@ There are two ways: let’s assume your accounts are called `Personal` and `Work
 
 ## Stuck on `Authorizing…`
 
-## I’m stuck on the `Authorizing…` dialog for a long time.
+**I’m stuck on the `Authorizing…` dialog for a long time.**
 
 Follow the steps in this [[Troubleshooting]] guide.
