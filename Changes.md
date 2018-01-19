@@ -1,3 +1,5 @@
+<!-- Don’t rename this page, it’s linked from the extension directly as /changes . -->
+
 # What’s New!
 
 ## 2.8
