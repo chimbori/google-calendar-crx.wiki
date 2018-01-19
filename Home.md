@@ -11,4 +11,4 @@
 
 # For Webmasters
 
-- [[Webmasters|Webmasters]]
+- [[Adding markup to your pages to enable auto-detection of events|Webmasters]]
