@@ -8,7 +8,3 @@
 - [[Changelog|Changes]]
 - [[Reminders, Tasks, etc.|Reminders,-Tasks,-etc.]]
 - [[Supported Browsers|Supported-Browsers]]
-
-# For Webmasters
-
-- [[Adding markup to your pages to enable auto-detection of events|Webmasters]]
